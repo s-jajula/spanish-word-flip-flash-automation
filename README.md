@@ -3,7 +3,7 @@
 Automated End-to-End (E2E) test suite and CI/CD pipelines for **Spanish Word Flip Flash**, a React + TypeScript flashcard web application. Covers unit testing with **Vitest**, cross-browser E2E testing across **Chromium, Firefox, and WebKit** with **Playwright**, and automated pre- and post-deployment verification in **Jenkins (Docker-in-Docker)** and **GitHub Actions**.
 
 ## Key Features
-- **Cross-Browser Playwright Suite (e2e/):** Covers landing page rendering (home.spec.ts), 15-card deck flipping, counter progression, wrap-around navigation (flip-and-iterate.spec.ts), and randomized deck jumps (random-button.spec.ts).
+- **Cross-Browser Playwright Suite (e2e/):** Covers landing page rendering (home.spec.ts), 15-card deck flipping, counter progression, wrap-around navigation (flip-and-iterate.spec.ts), and randomized deck jumps (random-button.spec.ts).
 - **Environment-Driven Target Switching:** Uses E2E_BASE_URL in playwright.config.ts so the same test suite validates both http://localhost:8080 pre-deployment and a live URL post-deployment.
 - **Resilient Retry & Flake Diagnostics:** Handles simulated intermittent load errors via gotoHomeWithRetry and CI retries (retries: 2), capturing screenshots, traces, and videos automatically.
 - **Dual CI/CD Pipelines:**
